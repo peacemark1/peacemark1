@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I’m Peacemark Kportufe
 
-<!--
-**peacemark1/peacemark1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a graphic and web designer and product builder based in Accra, Ghana. I run Desire Lens Studio, where I work on brand identities, responsive websites and digital content.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### RoofFlow
+
+A roofing quote management SaaS project built with TypeScript.
+
+[Explore the repository](https://github.com/peacemark1/roofflow)
+
+### Voice assistant experiment
+
+A work-in-progress exploration of hands-free interaction, from spoken input to transcription and a spoken response.
+
+## Design practice
+
+My work includes graphic design, WordPress and Elementor websites, short-form video and motion graphics.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/peacemarkkportufe/)
+
+Open to international creative collaborations and remote opportunities.
